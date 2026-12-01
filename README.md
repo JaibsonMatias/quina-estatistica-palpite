@@ -1,5 +1,9 @@
 # Analisador Estatístico da Quina e Gerador de Palpites
 
+![Status](https://img.shields.io/badge/status-projeto%20de%20estudo-6f42c1?style=flat-square)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript)
+
 Aplicação web estática para analisar um histórico de resultados da Quina e gerar combinações de números com base em diferentes estratégias.
 
 > **Aviso importante:** os sorteios são independentes e aleatórios. As estatísticas não preveem resultados nem aumentam a probabilidade de ganhar. Use a ferramenta apenas para estudo e entretenimento e jogue com responsabilidade.
