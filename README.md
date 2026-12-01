@@ -1,4 +1,4 @@
-# Quina — Estatística e Palpites
+# Analisador Estatístico da Quina e Gerador de Palpites
 
 Aplicação web estática para analisar um histórico de resultados da Quina e gerar combinações de números com base em diferentes estratégias.
 
