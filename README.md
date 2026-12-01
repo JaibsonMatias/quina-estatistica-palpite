@@ -1,4 +1,5 @@
 # Analisador Estatístico da Quina e Gerador de Palpites
+[![Quality](https://github.com/JaibsonMatias/quina-estatistica-palpite/actions/workflows/quality.yml/badge.svg)](https://github.com/JaibsonMatias/quina-estatistica-palpite/actions/workflows/quality.yml)
 
 ![Status](https://img.shields.io/badge/status-projeto%20de%20estudo-6f42c1?style=flat-square)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/pt-BR/docs/Web/HTML)
